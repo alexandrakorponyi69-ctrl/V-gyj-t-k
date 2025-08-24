@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zsombor & Szandi VágyJáték</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ff6699, #660066);
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    #card {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 15px;
+      margin: 20px auto;
+      width: 80%;
+      max-width: 400px;
+      font-size: 20px;
+      min-height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0px 0px 15px rgba(0,0,0,0.4);
+    }
+    button {
+      margin-top: 20px;
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #ff3366;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff6699;
+    }
+  </style>
+</head>
+<body>
+  <h1>🔥 Zsombor & Szandi VágyJáték 🔥</h1>
+  <div id="card">Nyomj a gombra egy merész feladathoz!</div>
+  <button onclick="newCard()">Új kártya 🎲</button>
+
+  <script>
+    const cards = [
+      "Csókold meg a párod nyakát 1 percig 💋",
+      "Masszírozd meg a párod hátát 3 percig 💆",
+      "Suttogj egy titkos vágyat a fülébe 🔥",
+      "Adj egy lassú, érzéki csókot 😘",
+      "Kötözd meg játékosan a párod kezét (ha beleegyezik) ⛓️",
+      "Használjatok vibrátort 2 percig 🍑",
+      "Csukd be a párod szemét, és lepd meg valamivel 👀",
+      "Adj 10 csókot különböző helyekre 😏",
+      "Simogasd a párod testét lassan, 2 percig 🖐️",
+      "Használjátok az elektromos izgatót fél percig ⚡"
+    ];
+
+    function newCard() {
+      const random = Math.floor(Math.random() * cards.length);
+      document.getElementById("card").textContent = cards[random];
+    }
+  </script>
+</body>
+</html>
